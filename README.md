@@ -877,45 +877,107 @@ Este proyecto está bajo la Licencia MIT. Ver archivo `LICENSE` para más detall
 
 ## 👥 Autores
 
-- **Rafael Mendoza** - Desarrollo Backend
-- **Aldair Maestre** - Desarrollo Frontend
+**Proyecto de Grado - Universidad Nacional Abierta y a Distancia (UNAD)**
+
+- **Rafael Mendoza** - Desarrollo Backend y Arquitectura del Sistema
+- **Aldair Maestre** - Desarrollo Frontend y Diseño de Interfaz
+
+**Curso:** Proyecto de grado (Código: 202016907)  
+**Programa:** Ingeniería de Sistemas  
+**Escuela:** Ciencias Básicas, Tecnología e Ingeniería (ECBTI)
+
+---
+
+## 🎓 Contexto Académico
+
+Este proyecto corresponde a la **Fase 4: Desarrollo de la propuesta Ingenieril del proyecto** del curso Proyecto de Grado de la UNAD.
+
+### Objetivo del Proyecto
+
+Desarrollar una solución informática mediante metodologías ágiles para obtener un **prototipo funcional con nivel de maduración tecnológica TRL5**, enfocado en mejorar el acceso a servicios de salud en comunidades rurales de La Guajira, Colombia.
+
+### Alcance Académico
+
+- ✅ Implementación de metodología de desarrollo ágil
+- ✅ Análisis y documentación de requerimientos
+- ✅ Desarrollo de prototipo funcional TRL5
+- ✅ Código fuente gestionado en GitHub
+- ✅ Video demostrativo del funcionamiento del sistema
+- ✅ Documentación técnica completa
 
 ---
 
 ## 🙏 Agradecimientos
 
-- Comunidades indígenas de La Guajira por su colaboración
-- Universidad [Nombre] por el apoyo al proyecto
-- Todos los contribuidores y testers
+- **Comunidades indígenas de La Guajira** por su invaluable colaboración e inspiración
+- **Universidad Nacional Abierta y a Distancia (UNAD)** por el apoyo académico y recursos proporcionados
+- **Tutor del curso** por la orientación y retroalimentación durante el desarrollo del proyecto
+- **Compañeros de grupo** por las discusiones constructivas en los foros de aprendizaje
+- **Médicos y pacientes** que participaron en las pruebas piloto del sistema
 
 ---
 
 ## 📞 Contacto y Soporte
 
-- **Email:** soporte@telemedicina-laguajira.com
-- **Issues:** [GitHub Issues](https://github.com/tu-usuario/telemedicina-laguajira/issues)
-- **Documentación:** [Wiki del Proyecto](https://github.com/tu-usuario/telemedicina-laguajira/wiki)
+### Autores del Proyecto
+- **Rafael Mendoza**
+  - Email: rafa22mendoza@hotmail.com
+  - Rol: Líder Técnico - Backend
+
+- **Aldair Maestre**
+  - Email: [correo_aldair]
+  - Rol: Líder de Desarrollo - Frontend
+
+### Repositorio y Documentación
+- **GitHub:** [Repositorio del Proyecto](https://github.com/tu-usuario/telemedicina-laguajira)
+- **Issues:** Para reportar bugs o solicitar características
+- **Wiki:** Documentación técnica extendida
+
+### Soporte Académico
+- **Universidad:** Universidad Nacional Abierta y a Distancia (UNAD)
+- **Escuela:** ECBTI - Escuela de Ciencias Básicas, Tecnología e Ingeniería
+- **Curso:** 202016907 - Proyecto de grado
 
 ---
 
 ## 📚 Recursos Adicionales
 
-### Documentación
-- [Node.js Documentation](https://nodejs.org/docs)
-- [Express.js Guide](https://expressjs.com/guide)
-- [Sequelize Documentation](https://sequelize.org/docs)
-- [Flutter Documentation](https://docs.flutter.dev/)
-- [PostgreSQL Documentation](https://www.postgresql.org/docs/)
+### Documentación Técnica
+- [Node.js Documentation](https://nodejs.org/docs) - Runtime del backend
+- [Express.js Guide](https://expressjs.com/guide) - Framework web
+- [Sequelize Documentation](https://sequelize.org/docs) - ORM para PostgreSQL
+- [Flutter Documentation](https://docs.flutter.dev/) - Framework móvil
+- [PostgreSQL Documentation](https://www.postgresql.org/docs/) - Sistema de base de datos
+
+### Metodologías y Buenas Prácticas
+- [Metodologías Ágiles de Desarrollo](https://www.agilealliance.org/) - Scrum, Kanban
+- [Technology Readiness Levels (TRL)](https://minciencias.gov.co/sites/default/files/upload/convocatoria/anexo_1._technology_readiness_levels_-_trl.pdf) - Niveles de madurez tecnológica
+- [Git Best Practices](https://git-scm.com/book/en/v2) - Control de versiones
+- [REST API Design](https://restfulapi.net/) - Diseño de APIs RESTful
 
 ### Tutoriales Relacionados
-- [JWT Authentication with Node.js](https://jwt.io/introduction)
-- [Flutter REST API Integration](https://flutter.dev/docs/cookbook/networking)
-- [PostgreSQL Best Practices](https://wiki.postgresql.org/wiki/Don%27t_Do_This)
+- [JWT Authentication with Node.js](https://jwt.io/introduction) - Autenticación segura
+- [Flutter REST API Integration](https://flutter.dev/docs/cookbook/networking) - Consumo de APIs
+- [PostgreSQL Best Practices](https://wiki.postgresql.org/wiki/Don%27t_Do_This) - Optimización de BD
+- [Ciclo de vida de desarrollo ágil de software seguro](https://elibro-net.bibliotecavirtual.unad.edu.co/es/ereader/unad/197008) - Recurso UNAD
+
+### Referencias Bibliográficas (Normas APA)
+
+Miguel, H. B., & Luis Eduardo, B. R. (2020). *Ciclo de vida de desarrollo ágil de software seguro*. Editorial Los Libertadores. https://elibro-net.bibliotecavirtual.unad.edu.co/es/ereader/unad/197008
+
+Genero, M., Piattini, M., & Calero, C. (2005). *Metrics For Software Conceptual Models*. Imperial College Press.
+
+Armijos Carrión, J. L., Morocho Román, R. F., Redrován Castillo, F. F., & Apolinario, D. A. T. (2021). Estado Del Arte: Métricas Del Desarrollo De Software Móvil. *3C Tecnologia, 10*(3), 17–37. https://doi.org/10.17993/3ctecno/2021.v10n3e39.17-37
 
 ---
 
 <div align="center">
 
 **Desarrollado con ❤️ para mejorar el acceso a la salud en La Guajira**
+
+![Version](https://img.shields.io/badge/version-1.0.0-blue.svg)
+![Node](https://img.shields.io/badge/node-%3E%3D18.0.0-brightgreen.svg)
+![Flutter](https://img.shields.io/badge/flutter-%3E%3D3.0.0-blue.svg)
+![License](https://img.shields.io/badge/license-MIT-green.svg)
 
 </div>
